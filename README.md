@@ -101,31 +101,34 @@ Both commands also apply the theme. To select it again later, run `omarchy theme
 
 A Marketplace install checks out the theme files only. These are `colors.toml`, `light.mode`, `backgrounds/`, `preview.png`, `README.md`, and `LICENSE`. The theme is complete with these files, because Omarchy builds the app colors from `colors.toml`.
 
-The scripts in `extras/` stay on GitHub. The Marketplace validator lists them as `NON_THEME_PAYLOAD`. If you want them, clone the repository:
-
-```bash
-git clone https://github.com/hexawulf/omarchy-redshift-reverie-theme
-cd omarchy-redshift-reverie-theme
-```
-
-Run the commands in the next section from that folder. Each installer has a `--dry-run` option that changes nothing.
+The Ghostty theme and the Fastfetch layout stay in `extras/` on GitHub. The scripts that install them are in a separate repository, [omarchy-theme-extras](https://github.com/hexawulf/omarchy-theme-extras). They also work after a Marketplace install, because they download the files that are missing.
 
 ## Extras
 
-### Ghostty theme
-
-The installer copies the Ghostty theme and adds an Omarchy hook. The hook selects the matching Ghostty theme each time you switch themes. The installer makes a backup before it edits an existing file.
+Get the scripts first:
 
 ```bash
-./extras/ghostty/install-hook.sh --dry-run
-./extras/ghostty/install-hook.sh
+git clone https://github.com/hexawulf/omarchy-theme-extras.git
+cd omarchy-theme-extras
 ```
 
-You can also use the theme without Omarchy:
+Each script has a `--dry-run` option that changes nothing.
+
+### Ghostty theme
+
+The script copies the Ghostty theme and adds an Omarchy hook. The hook selects the matching Ghostty theme each time you switch themes. The script makes a backup before it edits an existing file.
 
 ```bash
+./ghostty-theme.sh install redshift-reverie --dry-run
+./ghostty-theme.sh install redshift-reverie
+```
+
+You can also use the theme without Omarchy. Clone this repository and copy the file:
+
+```bash
+git clone https://github.com/hexawulf/omarchy-redshift-reverie-theme
 mkdir -p ~/.config/ghostty/themes
-cp "extras/ghostty/Redshift Reverie" ~/.config/ghostty/themes/
+cp "omarchy-redshift-reverie-theme/extras/ghostty/Redshift Reverie" ~/.config/ghostty/themes/
 ```
 
 Then add this line to `~/.config/ghostty/config`:
@@ -139,27 +142,30 @@ theme = Redshift Reverie
 The layout shows the robot as 36x32 pixel art. It needs a Nerd Font and a terminal with true color.
 
 ```bash
-./extras/fastfetch/install-hook.sh --dry-run
-./extras/fastfetch/install-hook.sh
+./fastfetch-theme.sh install redshift-reverie --dry-run
+./fastfetch-theme.sh install redshift-reverie
 ```
 
-The installer keeps your current config as `default.jsonc`. The hook uses that file again when you switch to another theme.
+The script keeps your current config as `default.jsonc`. The hook uses that file again when you switch to another theme.
 
 ### Zoom intro
 
 You do not need to install the intro. Omarchy plays `backgrounds/intros/01-redshift-reverie.mp4` at login and when you select the theme.
 
-The scripts in `extras/zoom-on-load/` need `ffmpeg`. Use them to render the intro at another size. This example replaces the installed video with a 4K version:
+To render the intro at another size, use `render-intro.sh`. It needs `ffmpeg`. This example replaces the installed video with a 4K version:
 
 ```bash
-./extras/zoom-on-load/install-hook.sh --mode native --res 3840x2160
+./render-intro.sh redshift-reverie --res 3840x2160
 ```
 
 To disable all Omarchy intros, run `omarchy theme bg intro disable`.
 
 ### Remove the extras
 
-Add `--uninstall` to any of the three installers. The intro that ships with the theme stays in place.
+```bash
+./ghostty-theme.sh uninstall redshift-reverie
+./fastfetch-theme.sh uninstall redshift-reverie
+```
 
 ## Files
 
@@ -172,7 +178,7 @@ Add `--uninstall` to any of the three installers. The intro that ships with the 
 | `chromium.theme` | Window color for Chromium |
 | `backgrounds/01-redshift-reverie.jpeg` | Wallpaper, 2720x1530 |
 | `backgrounds/intros/01-redshift-reverie.mp4` | Zoom intro, 2560x1440, 60 fps, 5 seconds |
-| `extras/` | Ghostty theme, Fastfetch layout, and intro scripts |
+| `extras/` | Ghostty theme and Fastfetch layout |
 | `screenshots/` | Desktop, palette card, and intro preview |
 
 ## Credits and license
