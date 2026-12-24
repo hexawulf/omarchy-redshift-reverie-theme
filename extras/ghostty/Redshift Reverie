@@ -1,0 +1,41 @@
+# Redshift Reverie (暮霞思偶): standalone light theme for Ghostty
+# Dusk-mist canvas (#F5E8DB), slate-iron ink (#2A2939), visor-crimson cursor,
+# and a dusty cerulean selection.
+#
+# Install:
+#   mkdir -p ~/.config/ghostty/themes
+#   cp "extras/ghostty/Redshift Reverie" ~/.config/ghostty/themes/
+#
+# Activate in ~/.config/ghostty/config:
+#   theme = Redshift Reverie
+
+background = #F5E8DB
+foreground = #2A2939
+
+cursor-color = #B12126
+cursor-text = #FCF4EC
+
+selection-background = #BBDDE2
+selection-foreground = #1D1C2A
+
+split-divider-color = #9E98AC
+
+# Normal colors (0-7)
+palette = 0=#2A2939
+palette = 1=#B12126
+palette = 2=#376949
+palette = 3=#805A07
+palette = 4=#45528A
+palette = 5=#7F4A7D
+palette = 6=#29677A
+palette = 7=#E5CAB8
+
+# Bright colors (8-15)
+palette = 8=#635468
+palette = 9=#D53736
+palette = 10=#47845C
+palette = 11=#A07213
+palette = 12=#5C6DAF
+palette = 13=#9E609D
+palette = 14=#37829A
+palette = 15=#FCF4EC

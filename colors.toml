@@ -1,0 +1,46 @@
+# Redshift Reverie (暮霞思偶)
+# Low-glare dusk-mist light theme built around backgrounds/01-redshift-reverie.jpeg:
+# peach horizon haze, coral clouds, a dusty cerulean zenith, mauve stone arches,
+# and a slate-iron survey robot with a crimson visor thinking by the river.
+mode = "light"
+
+accent = "#b12126"
+selection = "#bbdde2"
+selection_foreground = "#1d1c2a"
+muted = "#635468"
+
+# Active border: visor crimson (#b12126) into dusty cerulean sky (#73a5b1).
+# Inactive border: muted slate-indigo shadow (#9e98ac).
+hyprland_active_border = "rgba(b12126ee) rgba(73a5b1ee) 45deg"
+hyprland_inactive_border = "rgba(9e98accc)"
+
+background = "#f5e8db"
+dark_background = "#eed9ca"
+darker_background = "#e5cab8"
+lighter_background = "#fcf4ec"
+
+foreground = "#2a2939"
+dark_foreground = "#635468"
+light_foreground = "#4a4458"
+bright_foreground = "#191824"
+
+red = "#b12126"
+yellow = "#805a07"
+orange = "#9a4824"
+green = "#376949"
+cyan = "#29677a"
+blue = "#45528a"
+magenta = "#7f4a7d"
+brown = "#6d4d3e"
+
+bright_red = "#d53736"
+bright_yellow = "#a07213"
+bright_green = "#47845c"
+bright_cyan = "#37829a"
+bright_blue = "#5c6daf"
+bright_magenta = "#9e609d"
+
+# Visor-crimson mark for Omarchy app icons and boot splash.
+icon_mark = "#b12126"
+splash_accent = "#b12126"
+splash_foreground = "#2a2939"

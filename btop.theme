@@ -1,0 +1,96 @@
+# Redshift Reverie (暮霞思偶): btop light theme
+# Dusk-mist canvas, slate-iron ink, and visor-crimson highlights.
+
+# Main background
+theme[main_bg]="#f5e8db"
+
+# Main text color
+theme[main_fg]="#2a2939"
+
+# Title color for boxes
+theme[title]="#2a2939"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#b12126"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#bbdde2"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#1d1c2a"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#635468"
+
+# Color of text appearing on top of graphs
+theme[graph_text]="#4a4458"
+
+# Background color of the percentage meters
+theme[meter_bg]="#eed9ca"
+
+# Misc colors for processes box
+theme[proc_misc]="#29677a"
+
+# CPU, Memory, Network, Proc box outline colors
+theme[cpu_box]="#b12126"
+theme[mem_box]="#376949"
+theme[net_box]="#45528a"
+theme[proc_box]="#7f4a7d"
+
+# Box divider line and small boxes line color
+theme[div_line]="#9e98ac"
+
+# Temperature graph color (sage -> ochre -> crimson)
+theme[temp_start]="#376949"
+theme[temp_mid]="#805a07"
+theme[temp_end]="#b12126"
+
+# CPU graph colors (cerulean -> slate indigo -> mauve)
+theme[cpu_start]="#29677a"
+theme[cpu_mid]="#45528a"
+theme[cpu_end]="#7f4a7d"
+
+# Mem/Disk free meter
+theme[free_start]="#376949"
+theme[free_mid]="#29677a"
+theme[free_end]="#45528a"
+
+# Mem/Disk cached meter
+theme[cached_start]="#5c6daf"
+theme[cached_mid]="#45528a"
+theme[cached_end]="#7f4a7d"
+
+# Mem/Disk available meter
+theme[available_start]="#47845c"
+theme[available_mid]="#37829a"
+theme[available_end]="#5c6daf"
+
+# Mem/Disk used meter
+theme[used_start]="#805a07"
+theme[used_mid]="#9a4824"
+theme[used_end]="#b12126"
+
+# Download graph colors
+theme[download_start]="#29677a"
+theme[download_mid]="#45528a"
+theme[download_end]="#7f4a7d"
+
+# Upload graph colors
+theme[upload_start]="#376949"
+theme[upload_mid]="#805a07"
+theme[upload_end]="#9a4824"
+
+# Process box color gradient
+theme[process_start]="#29677a"
+theme[process_mid]="#45528a"
+theme[process_end]="#b12126"
+
+# Graph gradient colors (dusk mist to slate iron and crimson)
+theme[gradient_color_0]="#f5e8db"
+theme[gradient_color_1]="#eed9ca"
+theme[gradient_color_2]="#e5cab8"
+theme[gradient_color_3]="#635468"
+theme[gradient_color_4]="#4a4458"
+theme[gradient_color_5]="#2a2939"
+theme[gradient_color_6]="#b12126"
+theme[gradient_color_7]="#b12126"

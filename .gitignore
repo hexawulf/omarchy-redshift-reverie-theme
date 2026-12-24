@@ -1,0 +1,8 @@
+.DS_Store
+*.bak
+*.tmp
+*.swp
+*~
+extras/**/*.mp4
+extras/**/*.mkv
+extras/**/*.mov
