@@ -2,13 +2,14 @@
 
 # Redshift Reverie — 暮霞思偶
 
-A warm dusk light theme for [Omarchy Linux](https://omarchy.org/) 4.6, with a pensive robot by an alien river. It includes a zoom intro, a [Ghostty](https://ghostty.org/) theme, and a pixel-art [Fastfetch](https://github.com/fastfetch-cli/fastfetch) layout.
+A warm dusk light theme for [Omarchy Linux](https://omarchy.org/) 4.6, with a pensive robot by an alien river. It includes an animated wallpaper, a zoom intro, a [Ghostty](https://ghostty.org/) theme, and a pixel-art [Fastfetch](https://github.com/fastfetch-cli/fastfetch) layout.
 
 [![Omarchy 4.6](https://img.shields.io/badge/Omarchy-4.6-B12126?style=flat-square&labelColor=EED9CA)](https://omarchy.org/)
 [![Light theme](https://img.shields.io/badge/Mode-Dusk%20Light-9A4824?style=flat-square&labelColor=EED9CA)](#color-palette)
 [![WCAG 2.1 checked](https://img.shields.io/badge/WCAG%202.1-AAA%20text-45528A?style=flat-square&labelColor=EED9CA)](#color-palette)
 [![Ghostty theme](https://img.shields.io/badge/Ghostty-Theme-29677A?style=flat-square&labelColor=EED9CA)](#ghostty-theme)
 [![Fastfetch layout](https://img.shields.io/badge/Fastfetch-Pixel%20Art-7F4A7D?style=flat-square&labelColor=EED9CA)](#fastfetch-layout)
+[![Animated wallpaper](https://img.shields.io/badge/Wallpaper-Animated%20Loop-9A4824?style=flat-square&labelColor=EED9CA)](#animated-wallpaper)
 [![Zoom intro](https://img.shields.io/badge/Intro-60%20fps%20Zoom-376949?style=flat-square&labelColor=EED9CA)](#zoom-intro)
 [![MIT License](https://img.shields.io/badge/License-MIT-635468?style=flat-square&labelColor=EED9CA)](LICENSE)
 
@@ -21,6 +22,12 @@ A warm dusk light theme for [Omarchy Linux](https://omarchy.org/) 4.6, with a pe
 Across a wide river on an unnamed world, ancient spires stand quiet behind wind-carved stone arches. A small survey unit made of weathered slate iron sits on a smooth boulder along the east bank. Its relay orders ended years ago, yet its twin antennas still catch faint static from the ringed moon overhead. Each evening, when the low sun turns the clouds coral and peach, the unit rests one metal hand against its chin. Its red visor glows against the cooling air as it watches golden light drift across the water. No telemetry logs run now, and no shuttle waits beyond the ridge. The unit simply stays by the shore and thinks until the river goes dark.
 
 ## Gallery
+
+### Animated wallpaper
+
+The robot blinks, looks up at the sky, and takes its hand off its chin. Then it returns to its first pose. The loop is 8 seconds long and has no sound. It starts and ends on the wallpaper.
+
+![Animated wallpaper preview](screenshots/loop-preview.webp)
 
 ### Zoom intro preview
 
@@ -178,11 +185,14 @@ To disable all Omarchy intros, run `omarchy theme bg intro disable`.
 | `chromium.theme` | Window color for Chromium |
 | `backgrounds/01-redshift-reverie.jpeg` | Wallpaper, 2720x1530 |
 | `backgrounds/intros/01-redshift-reverie.mp4` | Zoom intro, 2560x1440, 60 fps, 5 seconds |
+| `backgrounds/loops/01-redshift-reverie.mp4` | Animated wallpaper, 2560x1440, 24 fps, 8 seconds |
 | `extras/` | Ghostty theme and Fastfetch layout |
-| `screenshots/` | Desktop, palette card, and intro preview |
+| `screenshots/` | Desktop, palette card, and video previews |
 
 ## Credits and license
 
 Artwork: `暮霞思偶 / Redshift Reverie` (`backgrounds/01-redshift-reverie.jpeg`).
+
+Google Veo 3.1 made the animated loop from this wallpaper. Real-ESRGAN enlarged it to 2560x1440.
 
 Created by **0xWulf** (`dev@0xwulf.dev`) for [Omarchy Linux](https://omarchy.org/) and [Ghostty](https://ghostty.org/). Licensed under the [MIT License](LICENSE).
