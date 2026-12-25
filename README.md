@@ -23,6 +23,10 @@ Across a wide river on an unnamed world, ancient spires stand quiet behind wind-
 
 ## Gallery
 
+| Ghostty, Neovim, ANSI swatches, and btop | Tiled workflow with Omarchy menu and notification |
+|---|---|
+| ![Ghostty coding workspace](screenshots/ghostty-coding.png) | ![Tiled workflow with Omarchy menu](screenshots/workflow-tiled.png) |
+
 ### Animated wallpaper
 
 The robot blinks, looks up at the sky, and takes its hand off its chin. Then it returns to its first pose. The loop is 8 seconds long and has no sound. It starts and ends on the wallpaper. You can [turn it off or on](#turn-the-animated-wallpaper-on-or-off) with one command.
@@ -219,7 +223,7 @@ To disable all Omarchy intros, run `omarchy theme bg intro disable`.
 | `backgrounds/intros/01-redshift-reverie.mp4` | Zoom intro, 2560x1440, 60 fps, 5 seconds |
 | `backgrounds/loops/01-redshift-reverie.mp4` | Animated wallpaper, 2560x1440, 24 fps, 8 seconds |
 | `extras/` | Ghostty theme and Fastfetch layout (full and compact) |
-| `screenshots/` | Desktop, palette card, and video previews |
+| `screenshots/` | Desktop, coding, workflow, palette card, and video previews |
 
 ## Credits and license
 
