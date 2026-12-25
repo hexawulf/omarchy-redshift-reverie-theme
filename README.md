@@ -25,7 +25,7 @@ Across a wide river on an unnamed world, ancient spires stand quiet behind wind-
 
 ### Animated wallpaper
 
-The robot blinks, looks up at the sky, and takes its hand off its chin. Then it returns to its first pose. The loop is 8 seconds long and has no sound. It starts and ends on the wallpaper.
+The robot blinks, looks up at the sky, and takes its hand off its chin. Then it returns to its first pose. The loop is 8 seconds long and has no sound. It starts and ends on the wallpaper. You can [turn it off or on](#turn-the-animated-wallpaper-on-or-off) with one command.
 
 ![Animated wallpaper preview](screenshots/loop-preview.webp)
 
@@ -38,6 +38,26 @@ The intro starts at 1.12x and eases out for 5 seconds. The robot keeps its place
 ### Palette card
 
 ![Redshift Reverie palette card](screenshots/palette-card.png)
+
+## Turn the animated wallpaper on or off
+
+Copy one of these commands into a terminal. You do not need to download anything first.
+
+**Off** (show the still wallpaper):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/hexawulf/omarchy-theme-extras/main/loop.sh | bash -s off
+```
+
+**On** (play the animated wallpaper again):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/hexawulf/omarchy-theme-extras/main/loop.sh | bash -s on
+```
+
+The switch works for every Omarchy theme with an animated wallpaper. It stays set after a restart, a theme change, or a theme update. The intro still plays once.
+
+**Power use:** The animated wallpaper plays all the time, like the ones in the stock Omarchy themes. It stops behind a fullscreen window. On a desktop with a GeForce RTX 2080 Ti, the graphics card used about 90 W with the animation and about 50 W with the still wallpaper. Other graphics cards can differ. The [Omarchy manual](https://github.com/omacom/omarchy/blob/HEAD/manual/40-backgrounds.md) says that laptops on battery show the still wallpaper.
 
 ## Color palette
 
@@ -155,6 +175,18 @@ The layout shows the robot as 36x32 pixel art. It needs a Nerd Font and a termin
 
 The script keeps your current config as `default.jsonc`. The hook uses that file again when you switch to another theme.
 
+#### Compact layout for small screens
+
+The compact layout needs only 61 columns and 18 rows. It fits half of a 1366x768 laptop screen.
+
+![Redshift Reverie compact Fastfetch layout](screenshots/fastfetch-compact.png)
+
+```bash
+./fastfetch-theme.sh install redshift-reverie --compact
+```
+
+To go back to the full layout, run the same command without `--compact`.
+
 ### Zoom intro
 
 You do not need to install the intro. Omarchy plays `backgrounds/intros/01-redshift-reverie.mp4` at login and when you select the theme.
@@ -186,7 +218,7 @@ To disable all Omarchy intros, run `omarchy theme bg intro disable`.
 | `backgrounds/01-redshift-reverie.jpeg` | Wallpaper, 2720x1530 |
 | `backgrounds/intros/01-redshift-reverie.mp4` | Zoom intro, 2560x1440, 60 fps, 5 seconds |
 | `backgrounds/loops/01-redshift-reverie.mp4` | Animated wallpaper, 2560x1440, 24 fps, 8 seconds |
-| `extras/` | Ghostty theme and Fastfetch layout |
+| `extras/` | Ghostty theme and Fastfetch layout (full and compact) |
 | `screenshots/` | Desktop, palette card, and video previews |
 
 ## Credits and license
