@@ -4,6 +4,8 @@
 
 A warm dusk light theme for [Omarchy Linux](https://omarchy.org/) 4.6, with a pensive robot by an alien river. It includes an animated wallpaper, a zoom intro, a [Ghostty](https://ghostty.org/) theme, and a pixel-art [Fastfetch](https://github.com/fastfetch-cli/fastfetch) layout.
 
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/redshift-reverie)
+
 [![Omarchy 4.6](https://img.shields.io/badge/Omarchy-4.6-B12126?style=flat-square&labelColor=EED9CA)](https://omarchy.org/)
 [![Light theme](https://img.shields.io/badge/Mode-Dusk%20Light-9A4824?style=flat-square&labelColor=EED9CA)](#color-palette)
 [![WCAG 2.1 checked](https://img.shields.io/badge/WCAG%202.1-AAA%20text-45528A?style=flat-square&labelColor=EED9CA)](#color-palette)
